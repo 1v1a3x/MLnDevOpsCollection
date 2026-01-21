@@ -40,5 +40,13 @@ networks:
 
 
 -----------
+Get any docker compose file from dockers collections from services like
+https://docs.linuxserver.io/
+https://awesome-docker-compose.com/
+Public boilerplates 
+https://github.com/PAPAMICA/docker-compose-collection
+https://github.com/ChristianLempa/boilerplates/tree/main/library/compose
+Official Images etc.
+
 AdoptAnyDockerComposeToLocal:
 https://chat.z.ai/s/fd06aea5-454e-452c-a7dc-c08139aaa500
